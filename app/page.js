@@ -54,7 +54,7 @@ export default function HomePage() {
             <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center">
               <TrendingUp className="w-6 h-6 text-primary-foreground" />
             </div>
-            <span className="text-xl font-bold text-foreground">AgriPrice</span>
+            <span className="text-xl font-bold text-foreground">ຜູ້ຊ່ວຍກະສິກຳທີ່ທັນສະໄໝ</span>
           </Link>
           <div className="flex items-center gap-3">
             <Link href="/login">
@@ -76,10 +76,10 @@ export default function HomePage() {
         <div className="max-w-4xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-suggestion text-sm text-foreground mb-6">
             <Sprout className="w-4 h-4 text-primary" />
-            ການວາງແຜນກະສິກຳແບບສະຫຼາດ
+            ລະບົບຜູ້ຊ່ວຍກະສິກຳທີ່ທັນສະໄໝ
           </div>
           <h1 className="text-4xl md:text-6xl font-bold text-foreground leading-tight text-balance">
-            ວາງແຜນສະຫຼາດກວ່າ.
+            ຊ່ວຍທ່ານ ວາງແຜນສະຫຼາດກວ່າ
             <br />
             <span className="text-primary">ລາຄາຍຸຕິທຳກວ່າ.</span>
           </h1>
@@ -142,7 +142,7 @@ export default function HomePage() {
               </h2>
               <p className="mt-4 text-lg text-muted-foreground">
                 ບໍ່ວ່າທ່ານຈະບໍລິຫານສວນຂະໜາດນ້ອຍ ຫຼື ກິດຈະການກະສິກຳຂະໜາດໃຫຍ່,
-                AgriPrice ໃຫ້ຂໍ້ມູນເຈາະເລິກທີ່ທ່ານຕ້ອງການເພື່ອເພີ່ມຜົນຕອບແທນສູງສຸດ.
+                ຜູ້ຊ່ວຍກະສິກຳທີ່ທັນສະໄໝ ໃຫ້ຂໍ້ມູນເຈາະເລິກທີ່ທ່ານຕ້ອງການເພື່ອເພີ່ມຜົນຕອບແທນສູງສຸດ.
               </p>
               <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {benefits.map((benefit, index) => (
@@ -201,7 +201,7 @@ export default function HomePage() {
             ພ້ອມທີ່ຈະເພີ່ມປະສິດທິພາບສວນຂອງທ່ານແລ້ວບໍ?
           </h2>
           <p className="mt-4 text-lg text-primary-foreground/80">
-            ເຂົ້າຮ່ວມກັບຊາວກະສິກອນຫຼາຍພັນຄົນທີ່ໃຊ້ AgriPrice ເພື່ອຕັດສິນໃຈຢ່າງສະຫຼາດກວ່າເກົ່າ.
+            ເຂົ້າຮ່ວມກັບຊາວກະສິກອນຫຼາຍພັນຄົນທີ່ໃຊ້ ຜູ້ຊ່ວຍກະສິກຳທີ່ທັນສະໄໝ ເພື່ອຕັດສິນໃຈຢ່າງສະຫຼາດກວ່າເກົ່າ.
           </p>
           <div className="mt-10">
             <Link href="/signup">
@@ -218,7 +218,7 @@ export default function HomePage() {
       <footer className="py-12 px-4 bg-muted/30 border-t border-border">
         <div className="max-w-6xl mx-auto">
           <div className="pt-8 border-t border-border text-center text-sm text-muted-foreground">
-            @2026 AgriPrice.
+            @2026 ຜູ້ຊ່ວຍກະສິກຳທີ່ທັນສະໄໝ.
           </div>
         </div>
       </footer>

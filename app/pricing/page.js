@@ -106,7 +106,7 @@ function PriceCard({ item }) {
 
         <div className="grid grid-cols-2 gap-4 mb-4">
           <div>
-            <p className="text-xs text-muted-foreground mb-1">ລາຄາຕະຫຼາດ</p>
+            <p className="text-xs text-muted-foreground mb-1">ລາຄາປັດຈຸບັນ</p>
             <p className="text-xl font-bold text-foreground">{formatKip(item.marketPrice)}</p>
             <p className="text-xs text-muted-foreground">ຕໍ່ {item.unit}</p>
           </div>
@@ -118,7 +118,7 @@ function PriceCard({ item }) {
         </div>
 
         {/* Volumes carry the same unit as the price. */}
-        <div className="mb-4 grid grid-cols-2 gap-4 text-sm">
+        {/* <div className="mb-4 grid grid-cols-2 gap-4 text-sm">
           <div>
             <p className="text-xs text-muted-foreground">ອຸປະທານ (30 ວັນ)</p>
             <p className="font-medium text-foreground">
@@ -131,10 +131,10 @@ function PriceCard({ item }) {
               {formatQuantity(item.currentDemand, item.unit)}
             </p>
           </div>
-        </div>
+        </div> */}
 
         {/* Supply/Demand Ratio Visualization */}
-        <div className="mb-4">
+        {/* <div className="mb-4">
           <div className="flex items-center justify-between text-xs mb-1">
             <span className="text-muted-foreground">ອັດຕາສ່ວນອຸປະທານ/ຄວາມຕ້ອງການ</span>
             <span className={trendColor}>
@@ -149,10 +149,10 @@ function PriceCard({ item }) {
               style={{ width: `${Math.min(item.supplyDemandRatio * 50, 100)}%` }}
             />
           </div>
-        </div>
+        </div> */}
 
         {/* Trend Indicator */}
-        <div className="flex items-center justify-between py-2 border-t border-border">
+        {/* <div className="flex items-center justify-between py-2 border-t border-border">
           <div className="flex items-center gap-2">
             {item.trend === "up" ? (
               <TrendingUp className="w-4 h-4 text-trend-up" />
@@ -167,7 +167,7 @@ function PriceCard({ item }) {
             </span>
           </div>
           <span className="text-xs text-muted-foreground">ທຽບກັບອາທິດແລ້ວ</span>
-        </div>
+        </div> */}
 
         {/* Recommendation */}
         <div className="mt-3 p-3 bg-suggestion rounded-lg">
@@ -324,7 +324,7 @@ export default function PricingPage() {
       <main className="p-4 md:p-6 max-w-6xl mx-auto space-y-6">
         {/* Market Summary Cards */}
         {summary && (
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+          <div className="grid grid-cols-2 md:grid-cols-2 gap-4">
             <Card>
               <CardContent className="p-4">
                 <div className="flex items-center gap-2 mb-2">
@@ -343,7 +343,7 @@ export default function PricingPage() {
                 <p className="text-sm text-muted-foreground">ການປ່ຽນແປງລາຄາສະເລ່ຍ</p>
               </CardContent>
             </Card>
-            <Card>
+            {/* <Card>
               <CardContent className="p-4">
                 <div className="flex items-center gap-2 mb-2">
                   <ArrowUpRight className="w-5 h-5 text-trend-up" />
@@ -360,7 +360,7 @@ export default function PricingPage() {
                 <p className="text-2xl font-bold text-foreground">{summary.overstockedItems}</p>
                 <p className="text-sm text-muted-foreground">ສິນຄ້າເກີນ</p>
               </CardContent>
-            </Card>
+            </Card> */}
           </div>
         )}
 

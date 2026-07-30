@@ -78,7 +78,7 @@ export function RecommendationCard({ recommendation }) {
 
         <div className="mt-4 grid grid-cols-2 gap-3">
           <div className="p-2 bg-muted rounded-lg">
-            <p className="text-xs text-muted-foreground">ຊ່ວງປູກ</p>
+            <p className="text-xs text-muted-foreground">ຊ່ວງຜະລິດ</p>
             <p className="text-sm font-medium text-foreground">
               {recommendation.plantingWindow}
             </p>

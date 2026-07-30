@@ -14,12 +14,12 @@ const notoSansLao = Noto_Sans_Lao({
 });
 
 export const metadata: Metadata = {
-  title: "AgriPrice - Agricultural Market Forecasting",
+  title: "ຜູ້ຊ່ວຍກະສິກຳທີ່ທັນສະໄໝ - Agricultural Market Forecasting",
   description:
     "Smart demand forecasting and fair pricing platform for agricultural planning. Optimize your crop selection based on market trends.",
   generator: "v0.app",
   keywords: ["agriculture", "farming", "market forecast", "crop planning", "pricing"],
-  authors: [{ name: "AgriPrice" }],
+  authors: [{ name: "ຜູ້ຊ່ວຍກະສິກຳທີ່ທັນສະໄໝ" }],
   icons: {
     icon: [
       {

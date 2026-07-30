@@ -207,7 +207,7 @@ export default function DashboardPage() {
     <MainLayout title="ລະບົບຊ່ວຍເຫຼືອການກະສິກຳ">
       <main className="p-4 md:p-6 space-y-6">
         {/* Quick Stats */}
-        <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+        <div className="grid grid-cols-2 md:grid-cols-2 gap-4">
           <QuickStatCard
             title={
               peakMonth?.rangeLabel
@@ -226,13 +226,13 @@ export default function DashboardPage() {
             trend={null}
             icon={BarChart3}
           />
-          <QuickStatCard
+          {/* <QuickStatCard
             title="ການປ່ຽນແປງລາຄາສະເລ່ຍ"
             value={`+${summary?.avgPriceChange || 0}%`}
             change="ທຽບກັບອາທິດແລ້ວ"
             trend="up"
             icon={DollarSign}
-          />
+          /> */}
           {/* <QuickStatCard
             title="ພືດປູກອັນດັບໜຶ່ງ"
             value={recommendations[0]?.crop || "N/A"}

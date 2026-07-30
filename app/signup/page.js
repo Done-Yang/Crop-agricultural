@@ -77,7 +77,7 @@ export default function SignupPage() {
           <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center">
             <TrendingUp className="w-6 h-6 text-primary-foreground" />
           </div>
-          <span className="text-xl font-bold text-foreground">AgriPrice</span>
+          <span className="text-xl font-bold text-foreground">ຜູ້ຊ່ວຍກະສິກຳທີ່ທັນສະໄໝ</span>
         </Link>
       </header>
 

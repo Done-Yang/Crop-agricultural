@@ -294,7 +294,7 @@ export default function ForecastPage() {
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               <Card>
                 <CardContent className="p-4">
-                  <p className="text-sm text-muted-foreground">ເດືອນຄວາມຕ້ອງການສູງສຸດ</p>
+                  <p className="text-sm text-muted-foreground">ເດືອນມີການບໍລິໂພກສູງສຸດ</p>
                   <p className="text-2xl font-bold text-foreground">
                     {peakPoint ? `${peakPoint.month} ${peakPoint.year}` : "N/A"}
                   </p>
@@ -311,7 +311,7 @@ export default function ForecastPage() {
               </Card>
               <Card>
                 <CardContent className="p-4">
-                  <p className="text-sm text-muted-foreground">ລະດູຕ່ຳ</p>
+                  <p className="text-sm text-muted-foreground">ເດືອນມີການບໍລິໂພກຕ່ຳສຸດ</p>
                   <p className="text-2xl font-bold text-foreground">
                     {lowPoint ? `${lowPoint.month} ${lowPoint.year}` : "N/A"}
                   </p>
@@ -433,7 +433,7 @@ export default function ForecastPage() {
             </Card>
 
             {/* Year-round planting calendar */}
-            {calendar.length > 0 && (
+            {/* {calendar.length > 0 && (
               <Card>
                 <CardHeader>
                   <div className="flex items-center gap-2">
@@ -454,12 +454,12 @@ export default function ForecastPage() {
                   </div>
                 </CardContent>
               </Card>
-            )}
+            )} */}
 
             {/* Seasonal Demand by Category */}
             <Card>
               <CardHeader>
-                <CardTitle className="text-lg">ຄວາມຕ້ອງການຕາມລະດູຕາມໝວດໝູ່</CardTitle>
+                <CardTitle className="text-lg">ຄວາມຕ້ອງການຕາມລະດູ ຂອງແຕ່ລະໝວດໝູ່</CardTitle>
                 <CardDescription>
                   ຄົບ 12 ເດືອນ — ລວມຂໍ້ມູນຈິງ ແລະ ພະຍາກອນ ເພື່ອໃຫ້ທຸກລະດູມີເດືອນຄົບຖ້ວນ
                 </CardDescription>
@@ -574,7 +574,7 @@ export default function ForecastPage() {
                         <p className="font-medium text-foreground">{topPick.unit ?? "-"}</p>
                       </div>
                       <div>
-                        <p className="text-xs text-muted-foreground">ຊ່ວງປູກ</p>
+                        <p className="text-xs text-muted-foreground">ຊ່ວງຜະລິດ</p>
                         <p className="font-medium text-foreground">{topPick.plantingWindow}</p>
                       </div>
                       <div>

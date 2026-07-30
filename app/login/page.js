@@ -48,7 +48,7 @@ export default function LoginPage() {
           <div className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center">
             <TrendingUp className="w-6 h-6 text-primary-foreground" />
           </div>
-          <span className="text-xl font-bold text-foreground">AgriPrice</span>
+          <span className="text-xl font-bold text-foreground">ຜູ້ຊ່ວຍກະສິກຳທີ່ທັນສະໄໝ</span>
         </Link>
       </header>
 
@@ -137,11 +137,11 @@ export default function LoginPage() {
               </div>
 
               {/* Demo credentials hint */}
-              <div className="mt-6 p-3 rounded-lg bg-suggestion text-sm text-muted-foreground">
+              {/* <div className="mt-6 p-3 rounded-lg bg-suggestion text-sm text-muted-foreground">
                 <p className="font-medium text-foreground mb-1">ຂໍ້ມູນເຂົ້າສູ່ລະບົບທົດລອງ:</p>
                 <p>ອີເມວ: demo@example.com</p>
                 <p>ລະຫັດຜ່ານ: password</p>
-              </div>
+              </div> */}
             </form>
           </CardContent>
         </Card>
